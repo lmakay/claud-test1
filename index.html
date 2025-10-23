@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anti-Aging Serum Recommendation Survey</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🧬 Cell-Based Anti-Aging Serum Finder</h1>
+            <p class="subtitle">Discover your personalized serum recommendation in 2 minutes</p>
+        </header>
+
+        <div id="survey-container" class="survey-container">
+            <div class="progress-bar">
+                <div id="progress" class="progress"></div>
+            </div>
+            <div class="question-counter">
+                <span id="current-question">1</span> / <span id="total-questions">8</span>
+            </div>
+
+            <!-- Question 1: Age Range -->
+            <div class="question active" data-question="1">
+                <h2>What is your age range?</h2>
+                <p class="question-description">Different age groups have different cellular aging patterns</p>
+                <div class="options">
+                    <label class="option-card">
+                        <input type="radio" name="age" value="under-25" required>
+                        <span class="option-content">
+                            <span class="option-title">Under 25</span>
+                            <span class="option-desc">Prevention phase</span>
+                        </span>
+                    </label>
+                    <label class="option-card">
+                        <input type="radio" name="age" value="25-35" required>
+                        <span class="option-content">
+                            <span class="option-title">25-35</span>
+                            <span class="option-desc">Early signs</span>
+                        </span>
+                    </label>
+                    <label class="option-card">
+                        <input type="radio" name="age" value="35-45" required>
+                        <span class="option-content">
+                            <span class="option-title">35-45</span>
+                            <span class="option-desc">Active correction</span>
+                        </span>
+                    </label>
+                    <label class="option-card">
+                        <input type="radio" name="age" value="45-55" required>
+                        <span class="option-content">
+                            <span class="option-title">45-55</span>
+                            <span class="option-desc">Advanced care</span>
+                        </span>
+                    </label>
+                    <label class="option-card">
+                        <input type="radio" name="age" value="over-55" required>
+                        <span class="option-content">
+                            <span class="option-title">Over 55</span>
+                            <span class="option-desc">Intensive renewal</span>
+                        </span>
+                    </label>
+                </div>
+            </div>
+
+            <!-- Question 2: Skin Type -->
+            <div class="question" data-question="2">
+                <h2>What is your skin type?</h2>
+                <p class="question-description">Helps us recommend the right serum texture and formula</p>
+                <div class="options">
+                    <label class="option-card">
+                        <input type="radio" name="skinType" value="dry" required>
+                        <span class="option-content">
+                            <span class="option-title">Dry</span>
+                            <span class="option-desc">Tight, flaky, needs moisture</span>
+                        </span>
+                    </label>
+                    <label class="option-card">
+                        <input type="radio" name="skinType" value="oily" required>
+                        <span class="option-content">
+                            <span class="option-title">Oily</span>
+                            <span class="option-desc">Shiny, enlarged pores</span>
+                        </span>
+                    </label>
+                    <label class="option-card">
+                        <input type="radio" name="skinType" value="combination" required>
+                        <span class="option-content">
+                            <span class="option-title">Combination</span>
+                            <span class="option-desc">Oily T-zone, dry cheeks</span>
+                        </span>
+                    </label>
+                    <label class="option-card">
+                        <input type="radio" name="skinType" value="normal" required>
+                        <span class="option-content">
+                            <span class="option-title">Normal</span>
+                            <span class="option-desc">Balanced, not too dry or oily</span>
+                        </span>
+                    </label>
+                    <label class="option-card">
+                        <input type="radio" name="skinType" value="sensitive" required>
+                        <span class="option-content">
+                            <span class="option-title">Sensitive</span>
+                            <span class="option-desc">Easily irritated, reactive</span>
+                        </span>
+                    </label>
+                </div>
+            </div>
+
+            <!-- Question 3: Primary Concerns -->
+            <div class="question" data-question="3">
+                <h2>What are your primary aging concerns?</h2>
+                <p class="question-description">Select all that apply</p>
+                <div class="options checkbox-options">
+                    <label class="option-card">
+                        <input type="checkbox" name="concerns" value="wrinkles">
+                        <span class="option-content">
+                            <span class="option-title">Fine Lines & Wrinkles</span>
+                        </span>
+                    </label>
+                    <label class="option-card">
+                        <input type="checkbox" name="concerns" value="dark-spots">
+                        <span class="option-content">
+                            <span class="option-title">Dark Spots & Hyperpigmentation</span>
+                        </span>
+                    </label>
+                    <label class="option-card">
+                        <input type="checkbox" name="concerns" value="sagging">
+                        <span class="option-content">
+                            <span class="option-title">Loss of Firmness & Sagging</span>
+                        </span>
+                    </label>
+                    <label class="option-card">
+                        <input type="checkbox" name="concerns" value="dullness">
+                        <span class="option-content">
+                            <span class="option-title">Dull & Uneven Texture</span>
+                        </span>
+                    </label>
+                    <label class="option-card">
+                        <input type="checkbox" name="concerns" value="dehydration">
+                        <span class="option-content">
+                            <span class="option-title">Dehydration & Dryness</span>
+                        </span>
+                    </label>
+                    <label class="option-card">
+                        <input type="checkbox" name="concerns" value="pores">
+                        <span class="option-content">
+                            <span class="option-title">Enlarged Pores</span>
+                        </span>
+                    </label>
+                </div>
+            </div>
+
+            <!-- Question 4: Sun Exposure -->
+            <div class="question" data-question="4">
+                <h2>How much sun exposure do you typically get?</h2>
+                <p class="question-description">UV damage is a major factor in skin aging</p>
+                <div class="options">
+                    <label class="option-card">
+                        <input type="radio" name="sunExposure" value="minimal" required>
+                        <span class="option-content">
+                            <span class="option-title">Minimal</span>
+                            <span class="option-desc">Mostly indoors, use SPF daily</span>
+                        </span>
+                    </label>
+                    <label class="option-card">
+                        <input type="radio" name="sunExposure" value="moderate" required>
+                        <span class="option-content">
+                            <span class="option-title">Moderate</span>
+                            <span class="option-desc">Some outdoor time, inconsistent SPF</span>
+                        </span>
+                    </label>
+                    <label class="option-card">
+                        <input type="radio" name="sunExposure" value="high" required>
+                        <span class="option-content">
+                            <span class="option-title">High</span>
+                            <span class="option-desc">Frequent outdoor activities</span>
+                        </span>
+                    </label>
+                </div>
+            </div>
+
+            <!-- Question 5: Skincare Experience -->
+            <div class="question" data-question="5">
+                <h2>How experienced are you with active ingredients?</h2>
+                <p class="question-description">Helps us gauge the right potency for you</p>
+                <div class="options">
+                    <label class="option-card">
+                        <input type="radio" name="experience" value="beginner" required>
+                        <span class="option-content">
+                            <span class="option-title">Beginner</span>
+                            <span class="option-desc">New to serums and actives</span>
+                        </span>
+                    </label>
+                    <label class="option-card">
+                        <input type="radio" name="experience" value="intermediate" required>
+                        <span class="option-content">
+                            <span class="option-title">Intermediate</span>
+                            <span class="option-desc">Used some actives before</span>
+                        </span>
+                    </label>
+                    <label class="option-card">
+                        <input type="radio" name="experience" value="advanced" required>
+                        <span class="option-content">
+                            <span class="option-title">Advanced</span>
+                            <span class="option-desc">Experienced with retinoids, acids, etc.</span>
+                        </span>
+                    </label>
+                </div>
+            </div>
+
+            <!-- Question 6: Lifestyle Factors -->
+            <div class="question" data-question="6">
+                <h2>Which lifestyle factors apply to you?</h2>
+                <p class="question-description">Select all that apply</p>
+                <div class="options checkbox-options">
+                    <label class="option-card">
+                        <input type="checkbox" name="lifestyle" value="stress">
+                        <span class="option-content">
+                            <span class="option-title">High Stress Levels</span>
+                        </span>
+                    </label>
+                    <label class="option-card">
+                        <input type="checkbox" name="lifestyle" value="sleep">
+                        <span class="option-content">
+                            <span class="option-title">Poor Sleep Quality</span>
+                        </span>
+                    </label>
+                    <label class="option-card">
+                        <input type="checkbox" name="lifestyle" value="smoking">
+                        <span class="option-content">
+                            <span class="option-title">Smoker or Former Smoker</span>
+                        </span>
+                    </label>
+                    <label class="option-card">
+                        <input type="checkbox" name="lifestyle" value="pollution">
+                        <span class="option-content">
+                            <span class="option-title">High Pollution Environment</span>
+                        </span>
+                    </label>
+                    <label class="option-card">
+                        <input type="checkbox" name="lifestyle" value="exercise">
+                        <span class="option-content">
+                            <span class="option-title">Regular Exercise</span>
+                        </span>
+                    </label>
+                </div>
+            </div>
+
+            <!-- Question 7: Budget -->
+            <div class="question" data-question="7">
+                <h2>What is your budget range?</h2>
+                <p class="question-description">We'll recommend serums within your comfort zone</p>
+                <div class="options">
+                    <label class="option-card">
+                        <input type="radio" name="budget" value="budget" required>
+                        <span class="option-content">
+                            <span class="option-title">Budget-Friendly</span>
+                            <span class="option-desc">Under $30</span>
+                        </span>
+                    </label>
+                    <label class="option-card">
+                        <input type="radio" name="budget" value="mid-range" required>
+                        <span class="option-content">
+                            <span class="option-title">Mid-Range</span>
+                            <span class="option-desc">$30-$80</span>
+                        </span>
+                    </label>
+                    <label class="option-card">
+                        <input type="radio" name="budget" value="premium" required>
+                        <span class="option-content">
+                            <span class="option-title">Premium</span>
+                            <span class="option-desc">$80-$150</span>
+                        </span>
+                    </label>
+                    <label class="option-card">
+                        <input type="radio" name="budget" value="luxury" required>
+                        <span class="option-content">
+                            <span class="option-title">Luxury</span>
+                            <span class="option-desc">$150+</span>
+                        </span>
+                    </label>
+                </div>
+            </div>
+
+            <!-- Question 8: Preference for Natural Ingredients -->
+            <div class="question" data-question="8">
+                <h2>What's your preference for ingredients?</h2>
+                <p class="question-description">Both natural and synthetic actives can be effective</p>
+                <div class="options">
+                    <label class="option-card">
+                        <input type="radio" name="ingredientPref" value="natural" required>
+                        <span class="option-content">
+                            <span class="option-title">Natural/Plant-Based</span>
+                            <span class="option-desc">Prefer botanical ingredients</span>
+                        </span>
+                    </label>
+                    <label class="option-card">
+                        <input type="radio" name="ingredientPref" value="scientific" required>
+                        <span class="option-content">
+                            <span class="option-title">Scientific/Lab-Made</span>
+                            <span class="option-desc">Prefer proven synthetic actives</span>
+                        </span>
+                    </label>
+                    <label class="option-card">
+                        <input type="radio" name="ingredientPref" value="no-preference" required>
+                        <span class="option-content">
+                            <span class="option-title">No Preference</span>
+                            <span class="option-desc">Open to both types</span>
+                        </span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="navigation">
+                <button type="button" id="prev-btn" class="btn btn-secondary" style="display: none;">Previous</button>
+                <button type="button" id="next-btn" class="btn btn-primary">Next</button>
+                <button type="button" id="submit-btn" class="btn btn-primary" style="display: none;">Get My Recommendation</button>
+            </div>
+        </div>
+
+        <!-- Results Section -->
+        <div id="results-container" class="results-container" style="display: none;">
+            <div class="results-header">
+                <h2>Your Personalized Serum Recommendations</h2>
+                <p class="results-intro">Based on your unique profile, we've selected the best cell-based anti-aging serums for you:</p>
+            </div>
+
+            <div id="recommendations" class="recommendations"></div>
+
+            <div class="results-footer">
+                <h3>Your Skincare Profile Summary</h3>
+                <div id="profile-summary" class="profile-summary"></div>
+                <button type="button" id="retake-btn" class="btn btn-secondary">Retake Survey</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
